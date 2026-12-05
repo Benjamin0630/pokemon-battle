@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pokemon Battle</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <h1>Pokemon Battle</h1>
+
+    <form id="battle-form">
+      <input type="text" id="first" placeholder="First Pokemon" aria-label="First Pokemon" autocomplete="off">
+      <input type="text" id="second" placeholder="Second Pokemon" aria-label="Second Pokemon" autocomplete="off">
+      <button type="submit">Battle</button>
+    </form>
+
+    <div id="message" role="status"></div>
+
+    <div class="toolbar">
+      <span id="count">0 battles</span>
+      <button type="button" id="clear-all">Clear All</button>
+    </div>
+
+    <div id="log"></div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
