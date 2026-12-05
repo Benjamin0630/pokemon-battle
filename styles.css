@@ -1,0 +1,69 @@
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  padding: 24px;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  background: #f2f3f5;
+  color: #222;
+}
+
+.app {
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 20px 24px 24px;
+  background: #fff;
+  border: 1px solid #999;
+  border-radius: 8px;
+}
+
+h1 { margin: 0 0 16px; font-size: 1.8rem; }
+
+#battle-form { display: flex; gap: 8px; }
+#battle-form input { flex: 1; min-width: 0; }
+
+input, button { font: inherit; padding: 8px 10px; }
+input { border: 1px solid #aaa; border-radius: 4px; }
+button {
+  border: 1px solid #888;
+  border-radius: 4px;
+  background: #f4f4f4;
+  cursor: pointer;
+}
+button:hover { background: #e6e6e6; }
+
+#message { margin: 12px 0; }
+#message:not(:empty) {
+  padding: 10px 12px;
+  border: 1px dashed #999;
+  border-radius: 4px;
+  background: #fafafa;
+}
+
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 12px;
+}
+
+.battle {
+  margin-bottom: 16px;
+  padding: 12px 16px;
+  border: 1px solid #999;
+  border-radius: 6px;
+  background: #fff;
+}
+.battle h2 { margin: 0 0 12px; font-size: 1.2rem; }
+
+.fighters { display: flex; gap: 16px; }
+.fighter { flex: 1; display: flex; gap: 12px; align-items: flex-start; }
+.fighter img { width: 96px; height: 96px; object-fit: contain; border: 1px solid #ccc; background: #fafafa; }
+.fighter .name { font-weight: bold; }
+.fighter p { margin: 2px 0; font-size: 0.9rem; }
+
+.battle .remove { display: block; margin: 8px 0 0 auto; }
+
+@media (max-width: 520px) {
+  .fighters { flex-direction: column; }
+}
